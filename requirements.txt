@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+llama-cpp-python
+chromadb
+faster-whisper
+PyMuPDF
+beautifulsoup4
+requests
